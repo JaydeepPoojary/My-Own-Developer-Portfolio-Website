@@ -168,13 +168,15 @@ lib/
 
 **Jaydeep**, Flutter Developer, Navi Mumbai, India
 
-- Portfolio: [your-final-site.pages.dev](https://your-final-site.pages.dev)
-- LinkedIn: [linkedin.com/in/your-username](https://linkedin.com/in/your-username)
-- GitHub: [github.com/your-username](https://github.com/your-username)
-- Email: your-email@example.com
+- Portfolio: https://jaydeep-portfolio-5yb.pages.dev/
+- LinkedIn: https://www.linkedin.com/in/jaydeep-poojary-218186279
+- GitHub: https://github.com/JaydeepPoojary
+- Email: www.jaydeeppoojary2001@gmail.com
 
 ---
 
-## License and usage
+## License
 
-This repository contains documentation only. The project source code is private and all rights are reserved. Please contact me if you would like to discuss it.
+All Rights Reserved.
+
+See [LICENSE](LICENSE) for details.
