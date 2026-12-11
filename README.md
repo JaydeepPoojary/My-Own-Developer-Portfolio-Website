@@ -25,7 +25,7 @@ I am happy to walk through the code, architecture and trade-offs in an interview
 
 | Portfolio (desktop) | Portfolio (mobile) | Admin app |
 |:---:|:---:|:---:|
-| ![Portfolio desktop](screenshots/portfolio-desktop.png) | ![Portfolio mobile](screenshots/portfolio-mobile.png) | ![Admin app](screenshots/admin-app.png) |
+| ![Portfolio desktop](screenshots/portfolio-desktop.png) | ![Portfolio mobile](screenshots/portfolio-mobile.jpg) | ![Admin app](screenshots/admin-app.jpg) |
 
 ---
 
